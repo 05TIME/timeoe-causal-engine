@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TIMEŒ — Causal Engine</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <p class="eyebrow">TIMEŒ PROJECT / CAUSAL AI ENGINE</p>
+        <h1>Deterministic Causal Model</h1>
+        <p class="lede">Define a state, apply a rule, inspect the consequence.</p>
+      </header>
+
+      <section class="grid">
+        <form id="model-form" class="panel model-panel">
+          <h2>Structural model</h2>
+          <label>Initial state <input id="state" value="stable" required /></label>
+          <label>Cause <input id="cause" value="missed sleep" required /></label>
+          <label>Intervention <input id="intervention" value="restore sleep" required /></label>
+          <label>Rule
+            <select id="rule">
+              <option value="strain">Strain reduces capacity</option>
+              <option value="focus">Focus improves output</option>
+              <option value="friction">Friction delays progress</option>
+            </select>
+          </label>
+          <button type="submit">Run model</button>
+        </form>
+
+        <section class="panel result-panel" aria-live="polite">
+          <p class="eyebrow">PREDICTED OUTCOME</p>
+          <h2 id="outcome">Capacity decreases; recovery restores baseline.</h2>
+          <div class="causal-path" id="causal-path">
+            <span>stable</span><b>→</b><span>missed sleep</span><b>→</b><span>reduced capacity</span><b>→</b><span>restore sleep</span><b>→</b><span>baseline restored</span>
+          </div>
+          <p class="note">Same state + same rule + same intervention = same outcome.</p>
+        </section>
+      </section>
+
+      <section class="panel chat-panel">
+        <div><p class="eyebrow">CHATBOT</p><h2>Ask the engine</h2></div>
+        <div id="messages" class="messages" aria-live="polite">
+          <p class="bot">State a cause, an outcome, or an intervention. I will return the defined relation.</p>
+        </div>
+        <form id="chat-form" class="chat-form">
+          <input id="chat-input" placeholder="What happens if friction increases?" autocomplete="off" required />
+          <button>Send</button>
+        </form>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
