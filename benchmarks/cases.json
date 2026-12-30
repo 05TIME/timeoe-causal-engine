@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Illustrative regression cases for the public deterministic rule prototype; not empirical observations.",
+  "cases": [
+    {
+      "id": "strain-001",
+      "description": "A strain rule maps a stated cause and recovery intervention to the configured capacity effects.",
+      "input": { "state": "stable", "cause": "missed sleep", "intervention": "restore sleep", "rule": "strain" },
+      "expected_path": ["stable", "missed sleep", "capacity decreases", "restore sleep", "capacity is restored"]
+    },
+    {
+      "id": "focus-001",
+      "description": "A focus rule maps a focus cause and pause intervention to the configured output effects.",
+      "input": { "state": "ready", "cause": "focused work", "intervention": "take a break", "rule": "focus" },
+      "expected_path": ["ready", "focused work", "output improves", "take a break", "output returns to baseline"]
+    },
+    {
+      "id": "friction-001",
+      "description": "A friction rule maps a friction cause and removal intervention to the configured progress effects.",
+      "input": { "state": "moving", "cause": "extra friction", "intervention": "remove friction", "rule": "friction" },
+      "expected_path": ["moving", "extra friction", "progress slows", "remove friction", "progress accelerates"]
+    }
+  ]
+}
