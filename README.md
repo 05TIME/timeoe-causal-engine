@@ -1,15 +1,39 @@
-# TIMEŒ Causal Engine
+# TIMEŒ Causal Engine — Developer Edition
 
-A dependency-free, deterministic causal-model chatbot. It runs directly in a browser and is suited to GitHub Pages.
+TIMEŒ Causal Engine is a small, dependency-free browser demonstration of explicit, deterministic rule evaluation.
 
-## Model
+## What it currently does
 
-The app has explicit inputs: initial state, cause, rule, and intervention. The selected rule deterministically maps those inputs to an outcome. The chatbot uses the same fixed rule set for its answers.
+The prototype accepts an initial-state description, a cause, a selected rule, and an intervention. It applies one of three predefined rule descriptions (strain, focus, or friction) and displays a textual outcome. Its chatbot returns fixed explanatory responses based on keyword matching.
 
-## Run
+## What it does not do
 
-Open `index.html` in a browser. No build step or API key is required.
+This release does **not** perform statistical causal discovery, estimate causal effects from data, learn structural causal models, forecast future events, or validate counterfactuals against observations. Its outputs are demonstrations of authored rules, not empirical findings or scientific evidence.
 
-## Extend
+## Run locally
 
-Add domain-specific rules to `rules` in `app.js`, then add the matching option in `index.html`.
+Open `index.html` in a modern browser. No build step, package installation, network request, or API key is required.
+
+## Project map
+
+- `index.html` — interface and input controls.
+- `styles.css` — presentation.
+- `app.js` — predefined rules, deterministic output, and keyword-based chatbot.
+- `docs/MODEL_SCOPE.md` — model assumptions, limitations, and evaluation roadmap.
+- `CONTRIBUTING.md` — contribution expectations.
+
+## Development principles
+
+1. Make assumptions and rule definitions explicit.
+2. Distinguish authored rules from evidence-derived causal claims.
+3. Prefer deterministic, reproducible examples.
+4. Document limitations and negative results.
+5. Never commit credentials, private datasets, unpublished research, or environment files.
+
+## Research boundary
+
+The private [TIMEŒ Scientific Research](https://github.com/05TIME/TIMEOE-Scientific-Research) repository remains the authoritative location for unpublished hypotheses, preregistration, physics research, experimental protocols, and internal evidence records. Only approved, self-contained software and public documentation belong here.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
